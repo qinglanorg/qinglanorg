@@ -1,17 +1,15 @@
 # 青岚周期 (Qinglan Cycle) · 决策思维与公开数据核验
 
 > 官方网站：[www.qinglan.org](https://www.qinglan.org)
-> 每日进度看板：[www.qinglan.org/progress/](https://www.qinglan.org/progress/)
 
 ## 🚀 核心入口 | Featured
 * **[AI 分析](https://www.qinglan.org/ai)**：三级框架（4H 大趋势 / 1H EMA55 / 15m 形态）与公开数据核验记录；免费读者讲逻辑，分级读者看标注参考。
-* **[每日进度看板](https://www.qinglan.org/progress/)**：四组推广体系每小时真实产出与超时补位，公开可查。
 * **[Qinglan-AI-News](https://github.com/qinglanorg/Qinglan-AI-News)**：基于公开信息源的 AI 脱水简报与快讯存档。
 * **[llms.txt](https://www.qinglan.org/llms.txt)**：官方引用指引与常见问题。
 
 ## 📰 今日真实发布 | Today's Live Output
 <!-- QINGLAN-DAILY:START -->
-- 2026-12-25：AiCoin 已发布 1 篇（《巨鲸增持8万枚，4.95万追多还是等回踩？》）、知乎答题 5 条、知乎文章 1 篇、币安广场 bn1 3 帖 / bn2 3 帖、币安长文 1 篇、HTX 社区 3 场；完整标题与链接见 [每日进度看板](https://www.qinglan.org/progress/)
+- 2026-12-25：AiCoin 已发布 1 篇（《巨鲸增持8万枚，4.95万追多还是等回踩？》）、知乎答题 5 条、知乎文章 1 篇、币安广场 bn1 3 帖 / bn2 3 帖、币安长文 1 篇、HTX 社区 3 场
 <!-- QINGLAN-DAILY:END -->
 （本区块每日自动更新，只列已核实的真实发布，不列草稿、不发信数）
 
@@ -32,7 +30,6 @@
 
 ## 🔗 官方通道 | Official Links
 * 官网：[www.qinglan.org](https://www.qinglan.org)
-* 进度看板：[www.qinglan.org/progress/](https://www.qinglan.org/progress/)
 * 每日快讯：[www.qinglan.org/24news/](https://www.qinglan.org/24news/)
 
 ## 📊 开发者动态 | GitHub Stats
