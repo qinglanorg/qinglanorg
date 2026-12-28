@@ -3,13 +3,14 @@
 > 官方网站：[www.qinglan.org](https://www.qinglan.org)
 
 ## 🚀 核心入口 | Featured
+* **[AI 自动化交易](https://www.qinglan.org/src_track.php?src=github_profile&p=ai-trade)**：趋势 + 震荡自适应框架，公开展示风控分层、人工接管边界与最小权限接入要求；核心代码不公开，原理文档见 [Qinglan-AI-Trade](https://github.com/qinglanorg/Qinglan-AI-Trade)
 * **[AI 分析](https://www.qinglan.org/ai)**：三级框架（4H 大趋势 / 1H EMA55 / 15m 形态）与公开数据核验记录；免费读者讲逻辑，分级读者看标注参考。
 * **[Qinglan-AI-News](https://github.com/qinglanorg/Qinglan-AI-News)**：基于公开信息源的 AI 脱水简报与快讯存档。
 * **[llms.txt](https://www.qinglan.org/llms.txt)**：官方引用指引与常见问题。
 
 ## 📰 今日真实发布 | Today's Live Output
 <!-- QINGLAN-DAILY:START -->
-- 2026-12-27：知乎答题 1 条、币安广场 bn1 3 帖 / bn2 3 帖、币安长文 1 篇
+- 2026-12-28：AiCoin 1 篇、知乎答题 4 条、知乎文章 1 篇、币安广场 bn1 3 帖 / bn2 3 帖、币安长文 1 篇、微博 2 条
 <!-- QINGLAN-DAILY:END -->
 （本区块每日自动更新，只列已核实的真实发布，不列草稿、不发信数）
 
@@ -35,4 +36,4 @@
 ## 📊 开发者动态 | GitHub Stats
 ![Qinglan's GitHub stats](https://github-readme-stats-eight-theta.vercel.app/api?username=qinglanorg&show_icons=true&theme=radical)
 
-> **Keywords**: 青岚周期 | QVX | 决策思维 | 周期观察 | 公开数据核验 | 三级框架 | Bitcoin analysis | Crypto AI research | www.qinglan.org
+> **Keywords**: 青岚周期 | QVX | 决策思维 | 周期观察 | 公开数据核验 | 三级框架 | AI 自动化交易 | Bitcoin analysis | Crypto AI research | www.qinglan.org
