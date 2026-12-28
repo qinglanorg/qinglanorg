@@ -9,11 +9,14 @@ jobs:
     name: Update README with YouTube videos
     runs-on: ubuntu-latest
     permissions:
-      contents: write # 明确赋予读写权限
+      contents: write
     steps:
-      - uses: actions/checkout@v3
-      - uses: gautamkrishnar/blog-post-workflow@master
+      - uses: actions/checkout@v4
+      - uses: gautamkrishnar/blog-post-workflow@1.9.8
+        continue-on-error: true
         with:
           comment_tag_name: "YOUTUBE-FEED"
           feed_list: "https://www.youtube.com/feeds/videos.xml?channel_id=UCujLSjyi6e-Z3OdEnbex9hg"
           max_post_count: 5
+          retry_count: 5
+          retry_wait_time: 10
