@@ -11,10 +11,11 @@
 ## 🎬 最新视频动态 | Latest YouTube
 这里自动同步 YouTube 频道最新内容（每 6 小时自动更新）：
 <!-- YOUTUBE-FEED:START -->
+- [AI 已经攻破密码学了？被攻破的不是比特币](https://www.youtube.com/watch?v=-CewgrsHacI)
+- [比特币第五轮周期推演：50万美元是梦还是必然？](https://www.youtube.com/shorts/9804jmXYSgE)
 - [复盘不是回看 K 线，是复盘你的执行](https://www.youtube.com/watch?v=v7w834ZKwSA)
 - [BTC 多单亏损 42%，账户依旧盈利 43.93%｜跨品种对冲实战复盘](https://www.youtube.com/watch?v=zVIuuK7Man4)
 - [看对行情却依旧亏损？90% 交易者栽在这一致命误区｜青岚 TPV 三点验证系统](https://www.youtube.com/watch?v=4gbqr5JmWb0)
-- [BTC暴跌7000点！全网多空双爆，我用TPV系统日内7战6胜扒光庄家套路！](https://www.youtube.com/watch?v=_-XhVgsuaN0)
 <!-- YOUTUBE-FEED:END -->
 
 ## 🛠 关于 | About
