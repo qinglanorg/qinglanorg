@@ -8,16 +8,9 @@
 * **[Qinglan-AI-News](https://github.com/qinglanorg/Qinglan-AI-News)**：基于公开信息源的 AI 脱水简报与快讯存档。
 * **[llms.txt](https://www.qinglan.org/llms.txt)**：官方引用指引与常见问题。
 
-## 📰 今日真实发布 | Today's Live Output
-<!-- QINGLAN-DAILY:START -->
-- 2026-12-29：AiCoin 1 篇、知乎答题 3 条、知乎文章 2 篇（提问式标题，末尾真链回官网）、币安广场 bn1 3 帖 / bn2 3 帖、币安长文 1 篇、微博 2 条、HTX 社区 1 场
-<!-- QINGLAN-DAILY:END -->
-（本区块每日自动更新，只列已核实的真实发布，不列草稿、不发信数）
-
 ## 🎬 最新视频动态 | Latest YouTube
 这里自动同步 YouTube 频道最新内容（每 6 小时自动更新）：
 <!-- YOUTUBE-FEED:START -->
-- [比特币第五轮周期推演：50万美元是梦还是必然？](https://www.youtube.com/shorts/9804jmXYSgE)
 - [复盘不是回看 K 线，是复盘你的执行](https://www.youtube.com/watch?v=v7w834ZKwSA)
 - [BTC 多单亏损 42%，账户依旧盈利 43.93%｜跨品种对冲实战复盘](https://www.youtube.com/watch?v=zVIuuK7Man4)
 - [看对行情却依旧亏损？90% 交易者栽在这一致命误区｜青岚 TPV 三点验证系统](https://www.youtube.com/watch?v=4gbqr5JmWb0)
